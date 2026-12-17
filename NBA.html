@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <!-- Standard HTML5 metadata helps browsers display the page correctly on desktop and mobile. -->
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f3f6fa">
+    <meta name="description" content="Explore NBA starting fives, compare eras, and learn how basketball stats work.">
+    <title>NBA Era Stats | Home</title>
+
+    <!-- Reuse the project's stylesheet and fonts so the HTML welcome page matches the PHP explorer. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="NBA.css">
+</head>
+<body>
+    <!-- The header provides the project identity and navigation to the working PHP sections. -->
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="NBA.html" aria-label="NBA Era Stats home">
+                <span class="brand-mark" aria-hidden="true">NBA</span>
+                <span>NBA Era Tracker</span>
+            </a>
+            <nav class="nav-links" aria-label="Main navigation">
+                <a href="#home">Home</a>
+                <a href="index.php#teams">Teams</a>
+                <a href="index.php#leaders">Era leaders</a>
+                <a href="index.php#how-it-works">How it works</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- The main landmark contains the welcome message and the primary route into the project. -->
+    <main>
+        <section class="hero" id="home" aria-labelledby="page-title">
+            <div>
+                <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Basketball data <span aria-hidden="true">/</span> Your guide to NBA history</p>
+                <h1 id="page-title">NBA Era Stats</h1>
+                <p class="hero-copy">Explore legendary starting fives, compare players across eras, and learn how the numbers tell the story of the game.</p>
+                <div class="hero-actions">
+                    <a class="hero-action hero-action-primary" href="index.php#teams">Explore the teams <span aria-hidden="true">&nbsp;→</span></a>
+                    <a class="hero-action" href="index.php#leaders">See era leaders</a>
+                </div>
+            </div>
+            <div class="hero-note"><strong>5</strong> featured teams <span aria-hidden="true">·</span> historical + current</div>
+        </section>
+
+        <!-- These navigation cards mirror the site's sitemap and open the matching PHP page sections. -->
+        <section class="home-paths" aria-label="Explore the site">
+            <a class="path-card" href="index.php#teams">
+                <span class="path-number">01 / TEAM EXPLORER</span>
+                <h2>Browse the teams</h2>
+                <p>Pick a season and explore a featured starting five.</p>
+                <span class="path-link">Choose a team <span aria-hidden="true">→</span></span>
+            </a>
+            <a class="path-card" href="index.php#leaders">
+                <span class="path-number">02 / COMPARISON</span>
+                <h2>Find era leaders</h2>
+                <p>See who leads the selected starters in each stat.</p>
+                <span class="path-link">Compare the stats <span aria-hidden="true">→</span></span>
+            </a>
+            <a class="path-card" href="index.php#how-it-works">
+                <span class="path-number">03 / BEGINNER CODERS</span>
+                <h2>Learn how it works</h2>
+                <p>Follow how seasons, stats, and rankings fit together.</p>
+                <span class="path-link">See the walkthrough <span aria-hidden="true">→</span></span>
+            </a>
+        </section>
+    </main>
+
+    <!-- The footer identifies this as the home page for the basketball stats learning project. -->
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <span>NBA Era Tracker <span aria-hidden="true">·</span> A basketball stats learning project</span>
+            <span>Continue to the interactive PHP explorer to compare teams and stats</span>
+        </div>
+    </footer>
+</body>
+</html>
