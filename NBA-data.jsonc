@@ -1,0 +1,26 @@
+{
+  // Comments are supported in JSONC files, such as this one in VS Code.
+  "featuredTeam": {
+    "id": "bulls",
+    "team": "Chicago Bulls",
+    "season": "1995-96",
+
+    // Per-game averages for the selected starting lineup.
+    "starters": [
+      {
+        "position": "PG",
+        "name": "Ron Harper",
+        "points": 7.4,
+        "rebounds": 2.7,
+        "assists": 2.6
+      },
+      {
+        "position": "SG",
+        "name": "Michael Jordan",
+        "points": 30.4,
+        "rebounds": 6.6,
+        "assists": 4.3
+      }
+    ]
+  }
+}
